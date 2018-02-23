@@ -1,0 +1,1 @@
+The APIBaker is a web application generation framework from JSON. The artifacts generated is Node/Express based web application, including the REST API and SQL to do database operation Create/Read/Update/Delete/Query. Here is an example.
